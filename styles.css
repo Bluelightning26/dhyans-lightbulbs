@@ -1,0 +1,86 @@
+:root{
+--text: rgba(0, 19, 200, 0.66);
+}
+
+.nunito {
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+}
+
+* {
+    font-family: "Nunito", sans-serif;
+}
+
+
+
+header {
+    padding: 20px;
+    text-align: center;
+    color: var(--text);
+}
+
+h1, h2 {
+    font-size: 2em;
+}
+
+img {
+    border-radius: 50%;
+    width: 100px;
+
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+p {
+    font-size: 1.5em;
+    color: var(--text);
+}
+
+.grid {
+    display: grid;
+    row-gap: 2em;
+    grid-template-areas:
+    "a c e g"
+    "b d f h";
+}
+
+footer {
+    text-align: center;
+    padding: 50px;
+    color: var(--text);
+    font-size: 2em;
+    animation: rotate 2s infinite linear ;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(20deg);
+    }
+    50% {
+        transform: rotate(0deg);
+    }
+    75% {
+        transform: rotate(-20deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-areas:
+        "a a"
+        "b b"
+        "c d"
+        "e f"
+        "g h";
+    }
+}
